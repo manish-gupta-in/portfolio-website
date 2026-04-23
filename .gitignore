@@ -1,0 +1,44 @@
+# Ignored directories
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Environment files (never commit these!)
+.env
+.env.local
+.env.production.local
+.env.development.local
+
+# Testing
+coverage/
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Personal files (don't commit to public repo)
+/Links/
+/Pictures/
+/Certificates/
+/Supporting Documents/
