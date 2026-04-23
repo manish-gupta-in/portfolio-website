@@ -2,7 +2,7 @@
 
 Professional portfolio website showcasing AI, Autonomous Systems, and Machine Learning engineering work.
 
-**Live Demo:** [Coming Soon]
+**Live Demo:** [[find here](https://manish-portfolio-iith.vercel.app/)]
 
 ## About
 
