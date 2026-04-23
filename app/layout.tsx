@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     openGraph: {
         type: 'website',
         locale: 'en_US',
-        url: 'https://manishgupta.vercel.app',
+        url: 'https://manish-portfolio-iith.vercel.app',
         title: 'Manish Gupta | AI & Autonomous Systems Engineer',
         description: 'Junior Research Fellow at TiHAN IIT Hyderabad | ADAS Development | Machine Learning | Computer Vision',
         siteName: 'Manish Gupta Portfolio',
